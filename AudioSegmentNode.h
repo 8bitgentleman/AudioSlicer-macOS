@@ -55,8 +55,11 @@ typedef NS_ENUM(NSUInteger, AudioSegmentNodeType) {
 - (double)startTime;
 - (double)endTime;
 - (double)duration;
+- (NSString *)title;
+- (id)valueForUndefinedKey:(NSString *)key;
 
 - (void)setDoesSplit:(BOOL)flag;
+- (void)collectLeavesIntoArray:(NSMutableArray *)array;
 - (BOOL)doesSplit;
 
 - (NSUInteger)numberOfChildren;
